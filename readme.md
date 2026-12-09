@@ -11,7 +11,7 @@
 
 ## 👨‍💻 About Me
 
-Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00) dengan fokus karier di bidang **Data Science, Data Analytics, dan Machine Learning**. Berpengalaman membangun pipeline analisis data *end-to-end*—mulai dari pembersihan data skala besar, *exploratory data analysis* (EDA), pemodelan prediktif & *clustering*, pengembangan sistem **Graph RAG**, hingga *deployment* aplikasi interaktif berbasis web.
+Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00) dengan fokus karier di bidang **Data Science, Data Analytics, dan Machine Learning**. Berpengalaman membangun pipeline analisis data *end-to-end* mulai dari pembersihan data skala besar, *exploratory data analysis* (EDA), pemodelan prediktif & *clustering*, pengembangan sistem **Graph RAG**, hingga *deployment* aplikasi interaktif berbasis web.
 
 ---
 
