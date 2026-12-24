@@ -55,8 +55,8 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
   * Membandingkan beberapa algoritma dan memilih **LightGBM** dengan performa **Akurasi 99.34%** dan **AUC 0.9955**.
   * Berdasarkan simulasi data historis, model mampu mendeteksi 51.842 dari 52.186 debitur berisiko gagal bayar, yang berpotensi menyelamatkan dana sebesar **$755.908.202**.
   * Melakukan *deployment* prototipe aplikasi prediksi ke **Streamlit Community Cloud**.
+  * link : https://github.com/Shodiqfathoni/id-x-Partners-data-scientist-credit-risk-project-/blob/main/idx_partners.ipynb
 * **Tech Stack:** `Python`, `PyCaret`, `LightGBM`, `Pandas`, `Matplotlib`, `Streamlit`
-* 🔗 **[Lihat Dashboard / Demo Aplikasi](#)** *(Ganti `#` dengan link Streamlit/GitHub Anda)*
 
 ---
 
