@@ -129,7 +129,7 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
 
 | Program / Sertifikasi | Penerbit | ID Kredensial & Tanggal | Preview Sertifikat |
 | :--- | :--- | :--- | :---: |
-| **Certificate of Competency – Bank Muamalat Business Intelligence Analyst Project Based Internship** | PT Bank Muamalat Indonesia | `241067IAPMGIB24122025` <br> *(Des 2025)* | ![Bank Muamalat](assets/certificates/sertifikat-bank-muamalat.png) |
+| **Certificate of Competency – Bank Muamalat Business Intelligence Analyst Project Based Internship** | PT Bank Muamalat Indonesia | `241067IAPMGIB24122025` <br> *(Des 2025)* | ![Bank Muamalat]([assets/certificates/sertifikat-bank-muamalat.png](https://www.linkedin.com/in/muhammad-shodiq-fathoni/overlay/Position/2819561630/treasury/?profileId=ACoAAEIhLP8B-kIe-1xNAhHxSHbDQL212Ba72uQ)) |
 | **Artificial Intelligence (Fresh Graduate Academy) – HCIA AI** | Digital Talent Scholarship (Komdigi) | `19511298840-68` <br> *(Nov 2025)* | ![FGA AI](assets/certificates/sertifikat-fga-ai.png) |
 | **Machine Learning (Fresh Graduate Academy) – Linear Models in ML** | Digital Talent Scholarship (Komdigi) | `19510714840-13` <br> *(Jul 2025)* | ![FGA ML Jul](assets/certificates/sertifikat-fga-ml-jul.png) |
 | **Machine Learning (Fresh Graduate Academy)** | Digital Talent Scholarship (Komdigi) | `19510458840-72` <br> *(Jun 2025)* | ![FGA ML Jun](assets/certificates/sertifikat-fga-ml-jun.png) |
