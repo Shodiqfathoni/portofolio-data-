@@ -32,12 +32,14 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
 * Melakukan proses **ETL** untuk membangun *master table* dari data perbankan guna mendukung analisis bisnis yang akurat.
 * Mengembangkan *dashboard* interaktif untuk memantau performa bisnis dan mengidentifikasi **KPI** utama.
 * Menyajikan *insight* berbasis data serta memberikan rekomendasi strategis berdasarkan hasil analisis *dashboard*.
+* **Link:** [Project-Based Virtual Intern](https://www.linkedin.com/in/muhammad-shodiq-fathoni/overlay/Position/2819561630/treasury/?profileId=ACoAAEIhLP8B-kIe-1xNAhHxSHbDQL212Ba72uQ)
 * **Keahlian:** Analitik Data, Data Modeling, ETL, Business Intelligence.
 
 ### 2. Project-Based Internship – Data Scientist
 **ID/X Partners x Rakamin Academy** | *Jun 2024 – Jul 2024 (Remote)*
 * Membangun model *machine learning* prediktif *end-to-end* untuk klasifikasi risiko kredit pada dataset skala besar.
 * Melakukan *data preprocessing*, penanganan *imbalanced data*, evaluasi model, hingga *deployment* aplikasi ke Streamlit.
+* **Link:** [Project-Based Virtual Intern](https://www.linkedin.com/in/muhammad-shodiq-fathoni/overlay/Position/2429204001/treasury/?profileId=ACoAAEIhLP8B-kIe-1xNAhHxSHbDQL212Ba72uQ)
 
 ---
 
@@ -68,6 +70,7 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
 ### 3. AI Caption Generator *(Top 10 Winner – IDCamp 2024 Developer Challenge)*
 * **Periode:** Jan 2025 – Apr 2025
 * **Deskripsi:** Proyek berbasis AI yang berhasil menjadi salah satu **10 Pemenang** pada ajang **IDCamp 2024** (*Dicoding Academy*). Aplikasi ini dirancang untuk menghasilkan *caption* kreatif dan relevan secara otomatis dengan memanfaatkan kecerdasan buatan.
+* **Link:** [Blog / Artikel](https://www.linkedin.com/in/muhammad-shodiq-fathoni/overlay/Project/1137093833/treasury/?profileId=ACoAAEIhLP8B-kIe-1xNAhHxSHbDQL212Ba72uQ&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_projects_details%3BpQRThtbaQvyuEN8NWHLPKw%3D%3D)
 * **Tech Stack:** `Python`, `Artificial Intelligence`, `NLP / LLM`
 
 ---
@@ -80,6 +83,7 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
   * Membandingkan beberapa algoritma dan memilih **LightGBM** dengan performa **Akurasi 99.34%** dan **AUC 0.9955**.
   * Berdasarkan simulasi data historis, model mampu mendeteksi 51.842 dari 52.186 debitur berisiko gagal bayar, yang berpotensi menyelamatkan dana sebesar **$755.908.202**.
   * Melakukan *deployment* prototipe aplikasi prediksi ke **Streamlit Community Cloud**.
+  * **Link:** [PPT](https://www.linkedin.com/in/muhammad-shodiq-fathoni/overlay/Position/2429204001/treasury/?profileId=ACoAAEIhLP8B-kIe-1xNAhHxSHbDQL212Ba72uQ)
   * **Link:** [GitHub Notebook](https://github.com/Shodiqfathoni/id-x-Partners-data-scientist-credit-risk-project-/blob/main/idx_partners.ipynb)
 * **Tech Stack:** `Python`, `PyCaret`, `LightGBM`, `Pandas`, `Matplotlib`, `Streamlit`
 
@@ -100,6 +104,7 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
 ### 6. Students Prediction Models — Dicoding Academy
 * **Periode:** Mei 2024
 * **Deskripsi:** Membangun model prediktif (*classification*) untuk memprediksi performa akademik dan status kelulusan/dropout mahasiswa guna membantu institusi pendidikan melakukan intervensi lebih dini.
+* **Link:** [GitHub Repository](https://github.com/Shodiqfathoni/-Clasification-final-project-expert-dicoding-data-scientist)
 * **Tech Stack:** `Python`, `Pandas`, `Scikit-Learn`, `Machine Learning`
 
 ---
@@ -107,6 +112,7 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
 ### 7. Footwear Image Classification Using TensorFlow
 * **Periode:** Jan 2024
 * **Deskripsi:** Mengembangkan model *Deep Learning* berbasis *Convolutional Neural Network* (CNN) menggunakan **TensorFlow** untuk mengklasifikasikan citra alas kaki (sepatu, sandal, *boots*).
+* **Link:** [GitHub Repository](https://github.com/Shodiqfathoni/Tensorflow-project-intermediate-dicoding-data-scientist)
 * **Tech Stack:** `Python`, `TensorFlow`, `Deep Learning`, `Computer Vision`
 
 ---
