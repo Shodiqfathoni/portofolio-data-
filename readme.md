@@ -43,6 +43,7 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
 * **Dampak & Solusi Bisnis:**
   * Mengestimasi proyeksi emisi di masa depan dan mendeteksi dini potensi pelampauan batas regulasi.
   * Memberikan dasar pengambilan keputusan berbasis data untuk optimasi operasional, pengadaan *Carbon Credit*, serta perencanaan lingkungan jangka panjang.
+  * link : https://github.com/Shodiqfathoni/1_hackathon_project
 * **Tech Stack:** `Python`, `Pandas`, `Scikit-Learn`, `Machine Learning`
 
 ---
