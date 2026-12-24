@@ -56,7 +56,8 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
 
 ---
 
-### 2. Long-Document Summarization Pipeline berbasis Graph RAG
+### 2. Long-Document Summarization Pipeline berbasis Graph RAG 
+* **Periode:** juni 2026 – juli 2026
 * **Deskripsi:** Studi kasus empiris penerapan arsitektur **Graph RAG** untuk merangkum dokumen panjang (buku non-fiksi 32 *chunks*) secara komprehensif tanpa kehilangan konteks lintas bab (*lost-in-the-middle*).
 * **Highlight Teknis:**
   * Membangun pipeline ekstraksi entitas dan kanonisasi *Knowledge Graph* menggunakan **spaCy** dan **LLM** yang dikombinasikan dengan deteksi komunitas **Leiden** (*modularity score* **0.96**).
