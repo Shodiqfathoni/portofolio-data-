@@ -66,6 +66,7 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
   * Membersihkan dan memproses 1.500+ data karyawan serta melakukan analisis statistik untuk menemukan faktor utama *turnover*.
   * Membangun model klasifikasi dengan tingkat **akurasi 91%**.
   * Membuat visualisasi interaktif di **Looker Studio** dan aplikasi prediksi berbasis **Streamlit Cloud**.
+  * link : https://github.com/Shodiqfathoni/clasification-project-pertama-expert-dicoding-data-scientist
 * **Tech Stack:** `Python`, `Pandas`, `Scikit-Learn`, `Looker Studio`, `Streamlit`
 
 ---
@@ -76,6 +77,7 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
   * Menyelesaikan 100% *missing values* dan melakukan normalisasi fitur numerik.
   * Mengoptimalkan model **K-Means Clustering** menjadi 3 segmen pelanggan utama dengan **Silhouette Score 82%**.
   * Menyajikan profil klaster (pembeli merek premium, opsi ramah anggaran, dan kendaraan jarak tempuh rendah) melalui dashboard **Power BI**.
+  * link : https://github.com/Shodiqfathoni/Clustering-project-IDcamp-beginner
 * **Tech Stack:** `Python`, `Scikit-Learn`, `K-Means`, `Seaborn`, `Power BI`
 
 ---
