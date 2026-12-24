@@ -33,6 +33,7 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
   * Membangun pipeline ekstraksi entitas dan kanonisasi *Knowledge Graph* menggunakan **spaCy** dan **LLM** yang dikombinasikan dengan deteksi komunitas **Leiden** (*modularity score* **0.96**).
   * Mengoptimalkan seleksi konteks menggunakan skor *composite centrality*, alokasi *budget* adaptif berbasis **MMR** (*Maximal Marginal Relevance*), serta peringkasan hierarkis **RAPTOR** (kompresi 83–87%).
   * Merancang sistem evaluasi **Quality Gate** otomatis (G-Eval, *entity consistency*, dan *sentence support*) untuk memvalidasi konsistensi faktual dan mencegah halusinasi LLM.
+  * link : https://zeneracourses.com/blog
 * **Tech Stack:** `Python`, `spaCy`, `LLM`, `NetworkX / Leiden`, `RAPTOR`, `G-Eval`
 
 ---
