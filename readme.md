@@ -131,8 +131,6 @@ Lulusan Sarjana Kehutanan dari **Universitas Lambung Mangkurat** (IPK 3.60/4.00)
 
 ## 📜 Certifications & Credentials
 
-> 💡 **Panduan Upload Gambar Sertifikat:**  
-> Buat folder bernama `assets/certificates/` di repositori GitHub Anda, lalu unggah file gambar sertifikat (`.png` atau `.jpg`) sesuai nama file di bawah ini agar gambar langsung tampil otomatis!
 
 | Program / Sertifikasi | Penerbit | ID Kredensial & Tanggal | Preview Sertifikat |
 | :--- | :--- | :--- | :---: |
